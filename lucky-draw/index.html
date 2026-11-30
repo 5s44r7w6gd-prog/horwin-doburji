@@ -278,8 +278,8 @@ footer a{color:var(--rust-hi);text-decoration:none}
 <script>
 /* ===== Settings: fill these in once ===== */
 var CONFIG = {
-  SUPABASE_URL: "",       // e.g. https://abcd1234.supabase.co
-  SUPABASE_ANON_KEY: "",  // the "anon public" key from Supabase > Project settings > API
+  SUPABASE_URL: "https://tlwxtsyxmmltdbizaisw.supabase.co",
+  SUPABASE_ANON_KEY: "sb_publishable_k0RBfUp0NTHoMltWmN8Adw_1Baxo4jO",  // public key, safe on the website
   CLOSES_AT: "2026-12-15T23:59:59+05:00",
   WHATSAPP: "923006198342",
   SOCIALS: [
@@ -458,7 +458,8 @@ function uuid() {
 function submitEntry() {
   if (!CONFIG.SUPABASE_URL || !CONFIG.SUPABASE_ANON_KEY) { $("msg").textContent = t("eSetup"); return; }
   var btn = $("next"); btn.disabled = true; btn.textContent = t("sending");
-  var H = {apikey: CONFIG.SUPABASE_ANON_KEY, Authorization: "Bearer " + CONFIG.SUPABASE_ANON_KEY};
+  var H = {apikey: CONFIG.SUPABASE_ANON_KEY};
+  if (CONFIG.SUPABASE_ANON_KEY.indexOf("sb_") !== 0) H.Authorization = "Bearer " + CONFIG.SUPABASE_ANON_KEY;
   var path = "web/" + uuid() + ".jpg";
   fetch(CONFIG.SUPABASE_URL + "/storage/v1/object/proofs/" + path, {
     method: "POST", headers: Object.assign({"Content-Type": "image/jpeg"}, H), body: proofBlob
