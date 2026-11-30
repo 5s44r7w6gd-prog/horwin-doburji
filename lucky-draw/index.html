@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Win a Horwin CR1 | Lucky Draw | Horwin Doburji Sialkot</title>
+<meta name="description" content="Win a Horwin CR1 electric motorcycle. Entry fee PKR 1,000. Apply online before 15 December 2026. Horwin Doburji Sialkot.">
+<meta name="theme-color" content="#0e0b09">
+<meta property="og:title" content="Win a Horwin CR1 – Mega Bike Giveaway">
+<meta property="og:description" content="Entry fee PKR 1,000. Apply online before 15 December 2026. Horwin Doburji Sialkot.">
+<meta property="og:image" content="https://horwindoburji.com/lucky-draw/cr1.webp">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..900&family=IBM+Plex+Mono:wght@400;500&family=Noto+Nastaliq+Urdu:wght@400;600&display=swap" rel="stylesheet">
+<style>
+/* Same showroom look as the home page (warm black, cream, rust), with giveaway gold from the CR1 poster. */
+:root{
+  --ink:#0e0b09;--panel:#18120e;--line:#2c221b;--cream:#e8e0c9;--muted:#a99f8a;
+  --rust:#a45a41;--rust-hi:#dd8a68;--gold:#e9b44c;--gold-hi:#f6cd6a;--ok:#7cc48f;--err:#ff9d84;
+  --display:"Archivo","Helvetica Neue",Arial,sans-serif;--mono:"IBM Plex Mono",ui-monospace,Menlo,Consolas,monospace;
+  --gutter:clamp(16px,4vw,56px);color-scheme:dark;
+}
+*{box-sizing:border-box}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:var(--display);font-size:16px;line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+[dir=rtl] body,[dir=rtl] .ur{font-family:"Noto Nastaliq Urdu",var(--display);line-height:2}
+.wrap{max-width:1180px;margin:0 auto;padding:0 var(--gutter)}
+.mono{font-family:var(--mono)}
+
+.nav{position:sticky;top:0;z-index:30;display:flex;align-items:center;gap:16px;padding:14px var(--gutter);background:rgba(14,11,9,.94);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800;letter-spacing:.02em}
+.brand img{height:28px}
+.nav .sp{flex:1}
+.nav a.l{text-decoration:none;color:var(--muted);font-size:15px}
+.nav a.l:hover{color:var(--cream)}
+.pill{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--gold);font:600 14px var(--display);cursor:pointer}
+[dir=rtl] .pill{font-family:var(--display)}
+[dir=rtl] .tagline,[dir=rtl] .kicker,[dir=rtl] .count h2,[dir=rtl] .fee small,[dir=rtl] .u span,[dir=rtl] .steps small,[dir=rtl] .soc small,[dir=rtl] .acct small,[dir=rtl] .copy{font-family:"Noto Nastaliq Urdu",var(--display);letter-spacing:0;text-transform:none}
+
+.hero{position:relative;overflow:hidden;background:radial-gradient(60% 70% at 72% 45%,#3a2410 0%,rgba(14,11,9,0) 70%)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(36px,6vw,72px);padding-bottom:clamp(28px,4vw,48px)}
+.tagline{display:inline-block;padding:6px 14px;background:var(--gold);color:var(--ink);font:700 13px var(--mono);letter-spacing:.14em;text-transform:uppercase}
+h1{margin:18px 0 0;font-weight:900;font-stretch:72%;font-size:clamp(56px,9vw,116px);line-height:.88;text-transform:uppercase;letter-spacing:-.01em}
+h1 em{font-style:normal;color:var(--gold)}
+.lead{margin:18px 0 0;color:var(--muted);font-size:clamp(17px,1.6vw,20px);max-width:34em}
+.feerow{display:flex;flex-wrap:wrap;align-items:center;gap:14px 18px;margin-top:28px}
+.fee{border:1px solid var(--gold);padding:10px 18px}
+.fee small{display:block;font:500 12px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.fee b{font-weight:900;font-stretch:75%;font-size:40px;line-height:1;color:var(--gold)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:52px;padding:0 26px;border:0;border-radius:2px;background:var(--gold);color:var(--ink);font:800 17px var(--display);text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--gold-hi)}
+.btn.ghost{background:transparent;color:var(--cream);border:1px solid var(--line)}
+.btn.ghost:hover{border-color:var(--muted)}
+.btn[disabled]{opacity:.45;cursor:not-allowed}
+.btn[hidden]{display:none}
+.bikeimg{width:100%;height:auto;display:block;filter:drop-shadow(0 30px 40px rgba(0,0,0,.6))}
+
+.count{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:var(--panel)}
+.count .wrap{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:20px;padding-top:28px;padding-bottom:28px}
+.count h2{margin:0;font:600 13px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--gold)}
+.count p{margin:4px 0 0;color:var(--muted);font-size:15px}
+.units{display:flex;gap:10px}
+.u{width:clamp(70px,10vw,100px);padding:12px 0;text-align:center;background:var(--ink);border:1px solid var(--gold)}
+.u b{display:block;font-weight:900;font-stretch:75%;font-size:clamp(36px,5vw,54px);line-height:1;font-variant-numeric:tabular-nums}
+.u span{font:500 11px var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gold)}
+.count.hot .u{border-color:var(--rust-hi)}.count.hot .u span,.count.hot h2{color:var(--rust-hi)}
+
+.apply{padding:clamp(48px,7vw,88px) 0}
+.apply .wrap{max-width:880px}
+.kicker{margin:0;font:500 13px var(--mono);letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+h2.big{margin:8px 0 0;font-weight:900;font-stretch:75%;font-size:clamp(38px,5vw,60px);line-height:1;text-transform:uppercase}
+.steps{list-style:none;margin:28px 0 0;padding:0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.steps li{padding:12px;border:1px solid var(--line);background:var(--panel);color:var(--muted)}
+.steps li small{display:block;font:600 11px var(--mono);letter-spacing:.14em}
+.steps li span{font-weight:600;font-size:14px}
+.steps li.on{background:var(--gold);border-color:var(--gold);color:var(--ink)}
+.steps li.done{color:var(--gold);border-color:#5a4520}
+.card{margin-top:14px;padding:clamp(20px,4vw,36px);background:var(--panel);border:1px solid var(--line)}
+.card h3{margin:0;font-size:22px}
+.card .sub{margin:6px 0 0;color:var(--muted);font-size:15px}
+.panel[hidden]{display:none}
+.socials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px}
+.soc{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:54px;padding:0 16px;border:1px solid var(--line);background:var(--ink);text-decoration:none;font-weight:700}
+.soc:hover{border-color:var(--gold)}
+.soc small{font:500 12px var(--mono);color:var(--muted)}
+.soc.done small{color:var(--ok)}
+.fld{display:grid;gap:6px;margin-top:16px}
+.fld label{font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+[dir=rtl] .fld label{font-family:"Noto Nastaliq Urdu",var(--display);letter-spacing:0;font-size:14px}
+.fld input,.fld textarea{width:100%;background:var(--ink);border:1px solid var(--line);color:var(--cream);padding:12px 14px;font:16px var(--display);border-radius:2px}
+.fld input[dir=ltr]{text-align:left}
+.fld input:focus,.fld textarea:focus{outline:2px solid var(--gold);outline-offset:1px}
+.fld .er{color:var(--err);font-size:13px;min-height:1.2em}
+.fld .hint{color:var(--muted);font-size:13px}
+.fld .hint.ok{color:var(--ok)}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 16px}
+.check{display:flex;align-items:flex-start;gap:10px;margin-top:18px;cursor:pointer;font-size:15px}
+.check input{width:20px;height:20px;margin-top:3px;accent-color:var(--gold);flex:none}
+.pay{display:grid;grid-template-columns:200px minmax(0,1fr);gap:24px;margin-top:20px;align-items:start}
+.pay img{width:200px;height:200px;background:#e9e6df;padding:8px;display:block}
+.acct{display:grid;gap:10px}
+.acct div small{display:block;font:500 11px var(--mono);letter-spacing:.12em;color:var(--muted)}
+.acct div b{font-family:var(--mono);font-weight:500;font-size:16px;direction:ltr;unicode-bidi:embed}
+.copy{margin-inline-start:8px;padding:2px 8px;min-height:28px;border:1px solid var(--line);background:transparent;color:var(--gold);font:500 12px var(--mono);cursor:pointer}
+.drop{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;min-height:150px;margin-top:22px;padding:16px;border:2px dashed var(--gold);background:#1b140a;text-align:center;cursor:pointer}
+.drop img{max-height:160px;max-width:100%}
+.drop small{color:var(--muted)}
+.drop input{position:absolute;width:1px;height:1px;opacity:0}
+.nav2{display:flex;justify-content:space-between;gap:12px;margin-top:26px}
+.msg{margin-top:14px;color:var(--err);font-size:15px;min-height:1.3em}
+.ticket{text-align:center;padding:8px 0}
+.ticket .t{margin-top:8px;font-weight:900;font-stretch:72%;font-size:clamp(48px,8vw,72px);line-height:1;color:var(--gold);direction:ltr}
+.ticket p{max-width:30em;margin:14px auto 0;color:var(--muted)}
+.ticket .btn{margin-top:22px;background:#1fa855;color:#fff}
+.closed{text-align:center;padding:12px 0}
+.closed b{display:block;font-size:24px}
+
+.rules{padding:0 0 clamp(48px,7vw,80px)}
+.rules .wrap{max-width:880px}
+.rules ol{margin:14px 0 0;padding-inline-start:20px;color:var(--muted)}
+.rules li{margin:6px 0}
+footer{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding:24px var(--gutter);border-top:1px solid var(--line);color:var(--muted);font-size:14px}
+footer a{color:var(--rust-hi);text-decoration:none}
+
+@media(max-width:820px){
+  .hero .wrap{grid-template-columns:1fr}.hero .pic{order:-1}
+  .steps{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .socials,.two{grid-template-columns:1fr}
+  .pay{grid-template-columns:1fr}.pay img{margin:0 auto}
+  .nav a.l{display:none}
+}
+</style>
+</head>
+<body>
+<header class="nav">
+  <a class="brand" href="/"><b>Horwin Doburji</b></a>
+  <span class="sp"></span>
+  <a class="l" href="/" data-i="navHome">Bikes</a>
+  <a class="l" href="#apply" data-i="navApply">Apply</a>
+  <button class="pill" id="lang" type="button">اردو</button>
+</header>
+
+<main>
+<section class="hero">
+  <div class="wrap">
+    <div>
+      <span class="tagline" data-i="tag">Mega bike giveaway</span>
+      <h1 data-i-html="h1">Win a Horwin <em>CR1!</em></h1>
+      <p class="lead" data-i="lead">Ride the future. Apply online in 4 easy steps, and your chance to ride home a new bike is yours.</p>
+      <div class="feerow">
+        <div class="fee"><small data-i="feeL">Entry fee</small><b>PKR 1,000</b></div>
+        <a class="btn" href="#apply" data-i="cta">Apply now</a>
+      </div>
+    </div>
+    <div class="pic"><img class="bikeimg" src="cr1.webp" alt="Horwin CR1 electric motorcycle" width="1200" height="900"></div>
+  </div>
+</section>
+
+<section class="count" id="count" aria-live="off">
+  <div class="wrap">
+    <div>
+      <h2 id="cTitle" data-i="cOpen">Entries close in</h2>
+      <p data-i="cWhen">15 December 2026, 11:59 PM (Pakistan time)</p>
+    </div>
+    <div class="units" role="timer" aria-label="Time left to apply">
+      <div class="u"><b id="dd">--</b><span data-i="d">Days</span></div>
+      <div class="u"><b id="hh">--</b><span data-i="h">Hours</span></div>
+      <div class="u"><b id="mm">--</b><span data-i="m">Min</span></div>
+      <div class="u"><b id="ss">--</b><span data-i="s">Sec</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="apply" id="apply">
+  <div class="wrap">
+    <p class="kicker" data-i="kick">Lucky draw · Horwin CR1</p>
+    <h2 class="big" data-i="how">How to apply?</h2>
+    <ol class="steps" id="steps">
+      <li><small><span data-i="st">Step</span> 1</small><span data-i="st1">Follow us</span></li>
+      <li><small><span data-i="st">Step</span> 2</small><span data-i="st2">Your details</span></li>
+      <li><small><span data-i="st">Step</span> 3</small><span data-i="st3">Pay &amp; upload</span></li>
+      <li><small><span data-i="st">Step</span> 4</small><span data-i="st4">Get your ticket</span></li>
+    </ol>
+
+    <form class="card" id="form" novalidate>
+      <!-- Step 1 -->
+      <div class="panel" data-step="1">
+        <h3 data-i="p1h">Follow all our social media accounts</h3>
+        <p class="sub" data-i="p1s">Tap each one, follow Horwin Doburji, then come back to this page.</p>
+        <div class="socials" id="socials"></div>
+        <div class="fld">
+          <label for="handle" data-i="handleL">Your TikTok or Instagram username</label>
+          <input id="handle" name="handle" dir="ltr" autocomplete="off" placeholder="@yourname" maxlength="40">
+          <span class="er" id="er-handle"></span>
+        </div>
+        <label class="check"><input type="checkbox" id="followed"> <span data-i="followC">I have followed all Horwin Doburji accounts</span></label>
+        <span class="er msg" id="er-followed"></span>
+      </div>
+
+      <!-- Step 2 -->
+      <div class="panel" data-step="2" hidden>
+        <h3 data-i="p2h">Your details</h3>
+        <p class="sub" data-i="p2s">One entry per CNIC. Your details are only used for this draw.</p>
+        <div class="two">
+          <div class="fld"><label for="name" data-i="nameL">Full name</label><input id="name" autocomplete="name" maxlength="60"><span class="er" id="er-name"></span></div>
+          <div class="fld"><label for="phone" data-i="phoneL">Phone / WhatsApp</label><input id="phone" type="tel" dir="ltr" inputmode="tel" autocomplete="tel" placeholder="03XX XXXXXXX" maxlength="16"><span class="er" id="er-phone"></span></div>
+        </div>
+        <div class="fld"><label for="cnic" data-i="cnicL">CNIC number</label><input id="cnic" dir="ltr" inputmode="numeric" placeholder="12345-1234567-1" maxlength="15"><span class="hint" id="cnicHint" data-i="cnicH">Type the 13 digits. Dashes are added for you.</span><span class="er" id="er-cnic"></span></div>
+        <div class="fld"><label for="address" data-i="addrL">Address</label><textarea id="address" rows="3" maxlength="200" autocomplete="street-address"></textarea><span class="er" id="er-address"></span></div>
+      </div>
+
+      <!-- Step 3 -->
+      <div class="panel" data-step="3" hidden>
+        <h3 data-i="p3h">Pay PKR 1,000 and upload proof</h3>
+        <p class="sub" data-i="p3s">Scan the QR in your banking app, or send to the account below.</p>
+        <div class="pay">
+          <img src="meezan-qr.png" alt="Meezan Bank QR code for Horwin Doburji Sialkot" width="200" height="200">
+          <div class="acct">
+            <div><small>SCAN &amp; PAY · MEEZAN BANK</small></div>
+            <div><small data-i="aTitle">Account title</small><b>HORWIN DOBURJI SIALKOT</b></div>
+            <div><small data-i="aNo">Account number</small><b>0617 0116 3741 95</b><button type="button" class="copy" data-copy="06170116374195" data-i="copy">Copy</button></div>
+            <div><small>IBAN</small><b>PK95 MEZN 0006 1701 1637 4195</b><button type="button" class="copy" data-copy="PK95MEZN0006170116374195" data-i="copy">Copy</button></div>
+            <div><small data-i="aBr">Branch</small><b>Meezan Bank · City Housing Sialkot</b></div>
+          </div>
+        </div>
+        <label class="drop" id="drop" for="proof">
+          <img id="preview" alt="" hidden>
+          <b id="dropT" data-i="dropT">Tap to upload your payment screenshot</b>
+          <small data-i="dropS">JPG or PNG. It is made smaller automatically for a fast upload.</small>
+          <input id="proof" type="file" accept="image/*">
+        </label>
+        <span class="er msg" id="er-proof"></span>
+      </div>
+
+      <!-- Step 4 -->
+      <div class="panel" data-step="4" hidden>
+        <div class="ticket">
+          <p class="kicker" data-i="okK">Entry submitted</p>
+          <div class="t" id="ticket">HD-CR1-0000</div>
+          <p data-i="okP">This is your ticket number. Take a screenshot. We will check your payment and follows and confirm on WhatsApp. The winner is announced on 15 December 2026.</p>
+          <a class="btn" id="wa" href="#" target="_blank" rel="noopener" data-i="okWa">Send my ticket on WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="closed" id="closed" hidden>
+        <b data-i="clB">Entries are closed.</b>
+        <p class="sub" data-i="clP">The draw is on 15 December 2026. Follow us on TikTok to watch it live.</p>
+      </div>
+
+      <p class="msg" id="msg" role="alert"></p>
+      <div class="nav2" id="nav2">
+        <button type="button" class="btn ghost" id="back" data-i="back">Back</button>
+        <button type="submit" class="btn" id="next" data-i="next">Next</button>
+      </div>
+    </form>
+  </div>
+</section>
+
+<section class="rules">
+  <div class="wrap">
+    <p class="kicker" data-i="rK">Rules</p>
+    <ol>
+      <li data-i="r1">One entry per CNIC. The entry fee is PKR 1,000 and is not refundable.</li>
+      <li data-i="r2">Your entry counts only after we confirm your payment and your follows.</li>
+      <li data-i="r3">Entries close on 15 December 2026 at 11:59 PM. The winner is picked at random from confirmed entries and announced live on TikTok.</li>
+      <li data-i="r4">You can also apply in person at the showroom.</li>
+    </ol>
+  </div>
+</section>
+</main>
+
+<footer>
+  <span>Horwin Doburji Sialkot · Near Anwar Khawaja Chowk, Pul Aik, Daska Road</span>
+  <span><a href="tel:+923006198342" dir="ltr">0300 6198342</a> · <a href="https://www.tiktok.com/@horwin.doburji" target="_blank" rel="noopener">TikTok @horwin.doburji</a></span>
+</footer>
+
+<script>
+/* ===== Settings: fill these in once ===== */
+var CONFIG = {
+  SUPABASE_URL: "",       // e.g. https://abcd1234.supabase.co
+  SUPABASE_ANON_KEY: "",  // the "anon public" key from Supabase > Project settings > API
+  CLOSES_AT: "2026-12-15T23:59:59+05:00",
+  WHATSAPP: "923006198342",
+  SOCIALS: [
+    {name: "TikTok",    url: "https://www.tiktok.com/@horwin.doburji"},
+    {name: "Instagram", url: ""},
+    {name: "Facebook",  url: ""},
+    {name: "YouTube",   url: ""}
+  ]
+};
+
+/* ===== English / Urdu ===== */
+var UR = {
+  navHome:"بائیکس", navApply:"اپلائی کریں", tag:"میگا بائیک گیو اوے", h1:"ہارون <em>CR1</em> جیتیں!",
+  lead:"مستقبل کی سواری۔ صرف 4 آسان مراحل میں آن لائن اپلائی کریں اور نئی بائیک گھر لے جانے کا موقع پائیں۔",
+  feeL:"انٹری فیس", cta:"ابھی اپلائی کریں", cOpen:"انٹری بند ہونے میں", cClosed:"انٹری بند ہو چکی ہے",
+  cWhen:"15 دسمبر 2026، رات 11:59 بجے (پاکستان وقت)", d:"دن", h:"گھنٹے", m:"منٹ", s:"سیکنڈ",
+  kick:"لکی ڈرا · ہارون CR1", how:"کیسے اپلائی کریں؟", st:"مرحلہ", st1:"ہمیں فالو کریں", st2:"آپ کی تفصیلات", st3:"ادائیگی اور ثبوت", st4:"اپنا ٹکٹ لیں",
+  p1h:"ہمارے تمام سوشل میڈیا اکاؤنٹس فالو کریں", p1s:"ہر بٹن دبائیں، ہارون دوبرجی کو فالو کریں، پھر اس صفحے پر واپس آئیں۔",
+  handleL:"آپ کا ٹک ٹاک یا انسٹاگرام یوزرنیم", followC:"میں نے ہارون دوبرجی کے تمام اکاؤنٹس فالو کر لیے ہیں",
+  p2h:"آپ کی تفصیلات", p2s:"ایک شناختی کارڈ پر ایک انٹری۔ آپ کی معلومات صرف اس ڈرا کے لیے استعمال ہوں گی۔",
+  nameL:"پورا نام", phoneL:"فون / واٹس ایپ", cnicL:"شناختی کارڈ نمبر", cnicH:"13 ہندسے لکھیں، ڈیش خود لگ جائیں گے۔", addrL:"پتہ",
+  p3h:"1,000 روپے ادا کریں اور ثبوت اپلوڈ کریں", p3s:"اپنی بینکنگ ایپ میں QR اسکین کریں یا نیچے دیے گئے اکاؤنٹ میں رقم بھیجیں۔",
+  aTitle:"اکاؤنٹ ٹائٹل", aNo:"اکاؤنٹ نمبر", aBr:"برانچ", copy:"کاپی",
+  dropT:"ادائیگی کا اسکرین شاٹ اپلوڈ کرنے کے لیے یہاں دبائیں", dropS:"JPG یا PNG۔ تیز اپلوڈ کے لیے تصویر خود چھوٹی ہو جاتی ہے۔",
+  okK:"انٹری جمع ہو گئی", okP:"یہ آپ کا ٹکٹ نمبر ہے، اس کا اسکرین شاٹ لے لیں۔ ہم آپ کی ادائیگی اور فالو چیک کر کے واٹس ایپ پر تصدیق کریں گے۔ نتیجہ 15 دسمبر 2026 کو۔",
+  okWa:"اپنا ٹکٹ واٹس ایپ پر بھیجیں", clB:"انٹری بند ہو چکی ہے۔", clP:"ڈرا 15 دسمبر 2026 کو ہوگا۔ لائیو دیکھنے کے لیے ٹک ٹاک پر فالو کریں۔",
+  back:"واپس", next:"آگے", submit:"انٹری جمع کریں", sending:"بھیجا جا رہا ہے…", done:"مکمل",
+  rK:"قواعد", r1:"ایک شناختی کارڈ پر ایک انٹری۔ انٹری فیس 1,000 روپے ہے اور واپس نہیں ہوگی۔",
+  r2:"آپ کی انٹری ادائیگی اور فالو کی تصدیق کے بعد ہی شمار ہوگی۔",
+  r3:"انٹری 15 دسمبر 2026 رات 11:59 بجے بند ہوگی۔ فاتح کا انتخاب تصدیق شدہ انٹریز میں سے قرعہ اندازی سے ہوگا اور ٹک ٹاک پر لائیو اعلان ہوگا۔",
+  r4:"آپ شوروم آ کر بھی اپلائی کر سکتے ہیں۔",
+  eHandle:"اپنا یوزرنیم لکھیں", eFollow:"براہ کرم پہلے تمام اکاؤنٹس فالو کریں اور خانے پر نشان لگائیں", eName:"اپنا پورا نام لکھیں",
+  ePhone:"درست موبائل نمبر لکھیں (03XXXXXXXXX)", eCnic:"شناختی کارڈ کے 13 ہندسے لکھیں", eAddr:"اپنا مکمل پتہ لکھیں",
+  eProof:"ادائیگی کا اسکرین شاٹ اپلوڈ کریں", eDup:"اس شناختی کارڈ پر پہلے ہی انٹری موجود ہے۔ مدد کے لیے واٹس ایپ کریں: 0300 6198342",
+  eClosed:"انٹری بند ہو چکی ہے۔", eNet:"انٹری نہیں بھیجی جا سکی۔ انٹرنیٹ چیک کر کے دوبارہ کوشش کریں، یا واٹس ایپ کریں: 0300 6198342",
+  eSetup:"آن لائن انٹری جلد شروع ہوگی۔ ابھی کے لیے واٹس ایپ کریں: 0300 6198342", ok13:"✓ درست شناختی کارڈ نمبر", copied:"کاپی ہو گیا", followed:"فالو ✓", open:"کھولیں"
+};
+var EN = {
+  cOpen:"Entries close in", cClosed:"Entries are closed", submit:"Submit entry", next:"Next", sending:"Sending…", done:"Done",
+  eHandle:"Type your username", eFollow:"Please follow all accounts and tick the box first", eName:"Type your full name",
+  ePhone:"Type a valid mobile number (03XXXXXXXXX)", eCnic:"Type all 13 digits of your CNIC", eAddr:"Type your full address",
+  eProof:"Upload your payment screenshot", eDup:"There is already an entry for this CNIC. WhatsApp 0300 6198342 for help.",
+  eClosed:"Entries are closed.", eNet:"Your entry could not be sent. Check your internet and try again, or WhatsApp 0300 6198342.",
+  eSetup:"Online entries open very soon. For now, WhatsApp 0300 6198342.", ok13:"✓ Valid CNIC number", copied:"Copied", followed:"Followed ✓", open:"Open"
+};
+var lang = "en";
+try { if (localStorage.getItem("hd-lang") === "ur") lang = "ur"; } catch (e) {}
+var orig = {};
+document.querySelectorAll("[data-i],[data-i-html]").forEach(function (el, i) { el.dataset.k = i; orig[i] = el.innerHTML; });
+function t(k) { return lang === "ur" ? (UR[k] || EN[k]) : EN[k]; }
+function applyLang() {
+  document.documentElement.lang = lang; document.documentElement.dir = lang === "ur" ? "rtl" : "ltr";
+  document.querySelectorAll("[data-i],[data-i-html]").forEach(function (el) {
+    var k = el.dataset.i || el.dataset.iHtml;
+    if (lang === "ur" && UR[k]) { if (el.dataset.iHtml) el.innerHTML = UR[k]; else el.textContent = UR[k]; }
+    else el.innerHTML = orig[el.dataset.k];
+  });
+  document.getElementById("lang").textContent = lang === "ur" ? "English" : "اردو";
+  renderSocials(); show(); tick();
+}
+document.getElementById("lang").onclick = function () {
+  lang = lang === "ur" ? "en" : "ur";
+  try { localStorage.setItem("hd-lang", lang); } catch (e) {}
+  applyLang();
+};
+
+/* ===== Countdown ===== */
+var END = Date.parse(CONFIG.CLOSES_AT);
+function isClosed() { return Date.now() >= END; }
+function pad(n) { return String(n).padStart(2, "0"); }
+function tick() {
+  var ms = Math.max(0, END - Date.now());
+  var d = Math.floor(ms / 864e5), h = Math.floor(ms % 864e5 / 36e5), m = Math.floor(ms % 36e5 / 6e4), s = Math.floor(ms % 6e4 / 1e3);
+  document.getElementById("dd").textContent = pad(d); document.getElementById("hh").textContent = pad(h);
+  document.getElementById("mm").textContent = pad(m); document.getElementById("ss").textContent = pad(s);
+  document.getElementById("count").classList.toggle("hot", ms > 0 && ms < 864e5);
+  document.getElementById("cTitle").textContent = t(ms > 0 ? "cOpen" : "cClosed");
+  if (ms === 0 && step < 4 && !document.getElementById("form").classList.contains("is-closed")) closeForm();
+}
+setInterval(tick, 1000);
+
+/* ===== Social buttons ===== */
+var visited = {};
+function renderSocials() {
+  var box = document.getElementById("socials"); box.innerHTML = "";
+  CONFIG.SOCIALS.filter(function (s) { return s.url; }).forEach(function (s) {
+    var a = document.createElement("a");
+    a.className = "soc" + (visited[s.name] ? " done" : ""); a.href = s.url; a.target = "_blank"; a.rel = "noopener";
+    a.innerHTML = "<span></span><small></small>";
+    a.firstChild.textContent = s.name; a.lastChild.textContent = visited[s.name] ? t("followed") : t("open") + " ↗";
+    a.onclick = function () { visited[s.name] = 1; setTimeout(renderSocials, 300); };
+    box.appendChild(a);
+  });
+}
+
+/* ===== Steps ===== */
+var step = 1, proofBlob = null;
+var $ = function (id) { return document.getElementById(id); };
+function show() {
+  document.querySelectorAll(".panel").forEach(function (p) { p.hidden = +p.dataset.step !== step; });
+  document.querySelectorAll("#steps li").forEach(function (li, i) {
+    li.className = i + 1 === step ? "on" : i + 1 < step ? "done" : "";
+  });
+  $("back").hidden = step === 1 || step === 4;
+  $("next").textContent = step === 3 ? t("submit") : step === 4 ? t("done") : t("next");
+  $("nav2").style.display = step === 4 ? "none" : "";
+}
+function err(id, key) { $("er-" + id).textContent = key ? t(key) : ""; return !key; }
+function digits(v) { return (v || "").replace(/\D/g, ""); }
+function normPhone(v) { var d = digits(v); if (d.indexOf("92") === 0 && d.length === 12) d = "0" + d.slice(2); return d; }
+
+$("cnic").addEventListener("input", function () {
+  var v = digits(this.value).slice(0, 13);
+  this.value = v.length > 12 ? v.slice(0, 5) + "-" + v.slice(5, 12) + "-" + v.slice(12) : v.length > 5 ? v.slice(0, 5) + "-" + v.slice(5) : v;
+  var ok = v.length === 13, h = $("cnicHint");
+  h.classList.toggle("ok", ok); h.textContent = ok ? t("ok13") : (lang === "ur" ? UR.cnicH : orig[h.dataset.k]);
+});
+
+function validate(s) {
+  var ok = true;
+  if (s === 1) {
+    ok = err("handle", $("handle").value.trim().length < 2 ? "eHandle" : "") && ok;
+    ok = err("followed", !$("followed").checked ? "eFollow" : "") && ok;
+  }
+  if (s === 2) {
+    ok = err("name", $("name").value.trim().length < 3 ? "eName" : "") && ok;
+    ok = err("phone", !/^03\d{9}$/.test(normPhone($("phone").value)) ? "ePhone" : "") && ok;
+    ok = err("cnic", digits($("cnic").value).length !== 13 ? "eCnic" : "") && ok;
+    ok = err("address", $("address").value.trim().length < 8 ? "eAddr" : "") && ok;
+  }
+  if (s === 3) ok = err("proof", proofBlob ? "" : "eProof");
+  return ok;
+}
+
+$("back").onclick = function () { $("msg").textContent = ""; step = Math.max(1, step - 1); show(); };
+$("form").addEventListener("submit", function (e) {
+  e.preventDefault(); $("msg").textContent = "";
+  if (isClosed()) return closeForm();
+  if (!validate(step)) return;
+  if (step < 3) { step++; show(); $("apply").scrollIntoView({behavior: "smooth"}); return; }
+  submitEntry();
+});
+
+/* ===== Screenshot: shrink to a JPEG under ~400 KB ===== */
+$("proof").addEventListener("change", function () {
+  var f = this.files && this.files[0]; if (!f) return;
+  var img = new Image(), url = URL.createObjectURL(f);
+  img.onload = function () {
+    var max = 1400, w = img.width, h = img.height, k = Math.min(1, max / Math.max(w, h));
+    var c = document.createElement("canvas"); c.width = Math.round(w * k); c.height = Math.round(h * k);
+    c.getContext("2d").drawImage(img, 0, 0, c.width, c.height);
+    c.toBlob(function (b) {
+      proofBlob = b; URL.revokeObjectURL(url);
+      var p = $("preview"); p.src = URL.createObjectURL(b); p.hidden = false;
+      $("dropT").textContent = "✓ " + f.name; err("proof", "");
+    }, "image/jpeg", 0.78);
+  };
+  img.onerror = function () { err("proof", "eProof"); };
+  img.src = url;
+});
+
+document.querySelectorAll(".copy").forEach(function (b) {
+  b.onclick = function () {
+    var v = b.dataset.copy;
+    (navigator.clipboard ? navigator.clipboard.writeText(v) : Promise.reject()).then(function () {
+      b.textContent = t("copied"); setTimeout(function () { b.textContent = lang === "ur" ? UR.copy : "Copy"; }, 1500);
+    }).catch(function () {});
+  };
+});
+
+/* ===== Send to the database ===== */
+function uuid() {
+  if (crypto.randomUUID) return crypto.randomUUID();
+  return "xxxxxxxx-xxxx-4xxx-yxxx-xxxxxxxxxxxx".replace(/[xy]/g, function (c) { var r = Math.random() * 16 | 0; return (c === "x" ? r : r & 3 | 8).toString(16); });
+}
+function submitEntry() {
+  if (!CONFIG.SUPABASE_URL || !CONFIG.SUPABASE_ANON_KEY) { $("msg").textContent = t("eSetup"); return; }
+  var btn = $("next"); btn.disabled = true; btn.textContent = t("sending");
+  var H = {apikey: CONFIG.SUPABASE_ANON_KEY, Authorization: "Bearer " + CONFIG.SUPABASE_ANON_KEY};
+  var path = "web/" + uuid() + ".jpg";
+  fetch(CONFIG.SUPABASE_URL + "/storage/v1/object/proofs/" + path, {
+    method: "POST", headers: Object.assign({"Content-Type": "image/jpeg"}, H), body: proofBlob
+  }).then(function (r) {
+    if (!r.ok) throw new Error("upload");
+    return fetch(CONFIG.SUPABASE_URL + "/rest/v1/rpc/submit_entry", {
+      method: "POST", headers: Object.assign({"Content-Type": "application/json"}, H),
+      body: JSON.stringify({
+        p_name: $("name").value.trim(), p_phone: normPhone($("phone").value), p_cnic: $("cnic").value,
+        p_address: $("address").value.trim(), p_handle: $("handle").value.trim(),
+        p_followed: $("followed").checked, p_proof: path, p_lang: lang
+      })
+    });
+  }).then(function (r) {
+    return r.json().then(function (j) { if (!r.ok) throw new Error((j && j.message) || "save"); return j; });
+  }).then(function (ticket) {
+    $("ticket").textContent = ticket;
+    $("wa").href = "https://wa.me/" + CONFIG.WHATSAPP + "?text=" + encodeURIComponent(
+      "Lucky Draw entry " + ticket + "\nName: " + $("name").value.trim() + "\nCNIC: " + $("cnic").value);
+    step = 4; show();
+  }).catch(function (e) {
+    var m = String(e && e.message);
+    $("msg").textContent = t(m.indexOf("DUPLICATE") > -1 ? "eDup" : m.indexOf("CLOSED") > -1 ? "eClosed" : "eNet");
+    if (m.indexOf("DUPLICATE") > -1) { step = 2; show(); }
+    if (m.indexOf("CLOSED") > -1) closeForm();
+  }).finally(function () { btn.disabled = false; if (step === 3) btn.textContent = t("submit"); });
+}
+
+function closeForm() {
+  $("form").classList.add("is-closed");
+  document.querySelectorAll(".panel").forEach(function (p) { p.hidden = true; });
+  $("closed").hidden = false; $("nav2").style.display = "none"; $("steps").style.display = "none";
+}
+
+applyLang();
+if (isClosed()) closeForm();
+</script>
+</body>
+</html>
