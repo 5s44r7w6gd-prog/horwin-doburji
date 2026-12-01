@@ -36,7 +36,7 @@ a{color:inherit}
 .nav a.l:hover{color:var(--cream)}
 .pill{min-height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--gold);background:transparent;color:var(--gold);font:600 14px var(--display);cursor:pointer}
 [dir=rtl] .pill{font-family:var(--display)}
-[dir=rtl] .tagline,[dir=rtl] .kicker,[dir=rtl] .count h2,[dir=rtl] .fee small,[dir=rtl] .u span,[dir=rtl] .steps small,[dir=rtl] .soc small,[dir=rtl] .acct small,[dir=rtl] .copy{font-family:"Noto Nastaliq Urdu",var(--display);letter-spacing:0;text-transform:none}
+[dir=rtl] .tagline,[dir=rtl] .kicker,[dir=rtl] .count h2,[dir=rtl] .fee small,[dir=rtl] .u span,[dir=rtl] .steps small,[dir=rtl] .soc a,[dir=rtl] .acct small,[dir=rtl] .copy{font-family:"Noto Nastaliq Urdu",var(--display);letter-spacing:0;text-transform:none}
 
 .hero{position:relative;overflow:hidden;background:radial-gradient(60% 70% at 72% 45%,#3a2410 0%,rgba(14,11,9,0) 70%)}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(24px,4vw,56px);align-items:center;padding-top:clamp(36px,6vw,72px);padding-bottom:clamp(28px,4vw,48px)}
@@ -81,10 +81,12 @@ h2.big{margin:8px 0 0;font-weight:900;font-stretch:75%;font-size:clamp(38px,5vw,
 .card .sub{margin:6px 0 0;color:var(--muted);font-size:15px}
 .panel[hidden]{display:none}
 .socials{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:20px}
-.soc{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:54px;padding:0 16px;border:1px solid var(--line);background:var(--ink);text-decoration:none;font-weight:700}
-.soc:hover{border-color:var(--gold)}
-.soc small{font:500 12px var(--mono);color:var(--muted)}
-.soc.done small{color:var(--ok)}
+.soc{display:flex;align-items:center;gap:12px;min-height:60px;padding:8px 12px 8px 14px;border:1px solid var(--line);background:var(--ink)}
+.soc.on{border-color:var(--gold);background:#1b140a}
+.soc label{flex:1;display:flex;align-items:center;gap:10px;font-weight:700;cursor:pointer;min-height:44px}
+.soc input{width:22px;height:22px;accent-color:var(--gold);flex:none}
+.soc a{display:inline-flex;align-items:center;min-height:40px;padding:0 12px;border:1px solid var(--line);text-decoration:none;font:500 12px var(--mono);color:var(--gold);white-space:nowrap}
+.soc a:hover{border-color:var(--gold)}
 .fld{display:grid;gap:6px;margin-top:16px}
 .fld label{font:500 12px var(--mono);letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
 [dir=rtl] .fld label{font-family:"Noto Nastaliq Urdu",var(--display);letter-spacing:0;font-size:14px}
@@ -186,15 +188,14 @@ footer a{color:var(--rust-hi);text-decoration:none}
     <form class="card" id="form" novalidate>
       <!-- Step 1 -->
       <div class="panel" data-step="1">
-        <h3 data-i="p1h">Follow all our social media accounts</h3>
-        <p class="sub" data-i="p1s">Tap each one, follow Horwin Doburji, then come back to this page.</p>
+        <h3 data-i="p1h">Follow us on TikTok, Instagram or Facebook</h3>
+        <p class="sub" data-i="p1s">Pick one or more. Tap Open, follow Horwin Doburji, come back and tick the ones you followed.</p>
         <div class="socials" id="socials"></div>
         <div class="fld">
-          <label for="handle" data-i="handleL">Your TikTok or Instagram username</label>
+          <label for="handle" data-i="handleL">Your username on the app you followed</label>
           <input id="handle" name="handle" dir="ltr" autocomplete="off" placeholder="@yourname" maxlength="40">
           <span class="er" id="er-handle"></span>
         </div>
-        <label class="check"><input type="checkbox" id="followed"> <span data-i="followC">I have followed all Horwin Doburji accounts</span></label>
         <span class="er msg" id="er-followed"></span>
       </div>
 
@@ -284,9 +285,8 @@ var CONFIG = {
   WHATSAPP: "923006198342",
   SOCIALS: [
     {name: "TikTok",    url: "https://www.tiktok.com/@horwin.doburji"},
-    {name: "Instagram", url: ""},
-    {name: "Facebook",  url: ""},
-    {name: "YouTube",   url: ""}
+    {name: "Instagram", url: "https://www.instagram.com/horwindoburji"},
+    {name: "Facebook",  url: ""}   // add the Facebook page link here
   ]
 };
 
@@ -297,8 +297,8 @@ var UR = {
   feeL:"انٹری فیس", cta:"ابھی اپلائی کریں", cOpen:"انٹری بند ہونے میں", cClosed:"انٹری بند ہو چکی ہے",
   cWhen:"15 دسمبر 2026، رات 11:59 بجے (پاکستان وقت)", d:"دن", h:"گھنٹے", m:"منٹ", s:"سیکنڈ",
   kick:"لکی ڈرا · ہارون CR1", how:"کیسے اپلائی کریں؟", st:"مرحلہ", st1:"ہمیں فالو کریں", st2:"آپ کی تفصیلات", st3:"ادائیگی اور ثبوت", st4:"اپنا ٹکٹ لیں",
-  p1h:"ہمارے تمام سوشل میڈیا اکاؤنٹس فالو کریں", p1s:"ہر بٹن دبائیں، ہارون دوبرجی کو فالو کریں، پھر اس صفحے پر واپس آئیں۔",
-  handleL:"آپ کا ٹک ٹاک یا انسٹاگرام یوزرنیم", followC:"میں نے ہارون دوبرجی کے تمام اکاؤنٹس فالو کر لیے ہیں",
+  p1h:"ہمیں ٹک ٹاک، انسٹاگرام یا فیس بک پر فالو کریں", p1s:"ایک یا زیادہ چنیں۔ کھولیں دبائیں، ہارون دوبرجی کو فالو کریں، واپس آ کر جن پر فالو کیا ان پر نشان لگائیں۔",
+  handleL:"جس ایپ پر فالو کیا، اس پر آپ کا یوزرنیم",
   p2h:"آپ کی تفصیلات", p2s:"ایک شناختی کارڈ پر ایک انٹری۔ آپ کی معلومات صرف اس ڈرا کے لیے استعمال ہوں گی۔",
   nameL:"پورا نام", phoneL:"فون / واٹس ایپ", cnicL:"شناختی کارڈ نمبر", cnicH:"13 ہندسے لکھیں، ڈیش خود لگ جائیں گے۔", addrL:"پتہ",
   p3h:"1,000 روپے ادا کریں اور ثبوت اپلوڈ کریں", p3s:"اپنی بینکنگ ایپ میں QR اسکین کریں یا نیچے دیے گئے اکاؤنٹ میں رقم بھیجیں۔",
@@ -311,7 +311,7 @@ var UR = {
   r2:"آپ کی انٹری ادائیگی اور فالو کی تصدیق کے بعد ہی شمار ہوگی۔",
   r3:"انٹری 15 دسمبر 2026 رات 11:59 بجے بند ہوگی۔ فاتح کا انتخاب تصدیق شدہ انٹریز میں سے قرعہ اندازی سے ہوگا اور ٹک ٹاک پر لائیو اعلان ہوگا۔",
   r4:"آپ شوروم آ کر بھی اپلائی کر سکتے ہیں۔",
-  eHandle:"اپنا یوزرنیم لکھیں", eFollow:"براہ کرم پہلے تمام اکاؤنٹس فالو کریں اور خانے پر نشان لگائیں", eName:"اپنا پورا نام لکھیں",
+  eHandle:"اپنا یوزرنیم لکھیں", eFollow:"کم از کم ایک ایپ پر فالو کریں اور اس پر نشان لگائیں", eName:"اپنا پورا نام لکھیں",
   ePhone:"درست موبائل نمبر لکھیں (03XXXXXXXXX)", eCnic:"شناختی کارڈ کے 13 ہندسے لکھیں", eAddr:"اپنا مکمل پتہ لکھیں",
   eProof:"ادائیگی کا اسکرین شاٹ اپلوڈ کریں", eDup:"اس شناختی کارڈ پر پہلے ہی انٹری موجود ہے۔ مدد کے لیے واٹس ایپ کریں: 0300 6198342",
   eClosed:"انٹری بند ہو چکی ہے۔", eNet:"انٹری نہیں بھیجی جا سکی۔ انٹرنیٹ چیک کر کے دوبارہ کوشش کریں، یا واٹس ایپ کریں: 0300 6198342",
@@ -319,7 +319,7 @@ var UR = {
 };
 var EN = {
   cOpen:"Entries close in", cClosed:"Entries are closed", submit:"Submit entry", next:"Next", sending:"Sending…", done:"Done",
-  eHandle:"Type your username", eFollow:"Please follow all accounts and tick the box first", eName:"Type your full name",
+  eHandle:"Type your username", eFollow:"Follow us on at least one app and tick it", eName:"Type your full name",
   ePhone:"Type a valid mobile number (03XXXXXXXXX)", eCnic:"Type all 13 digits of your CNIC", eAddr:"Type your full address",
   eProof:"Upload your payment screenshot", eDup:"There is already an entry for this CNIC. WhatsApp 0300 6198342 for help.",
   eClosed:"Entries are closed.", eNet:"Your entry could not be sent. Check your internet and try again, or WhatsApp 0300 6198342.",
@@ -362,18 +362,21 @@ function tick() {
 setInterval(tick, 1000);
 
 /* ===== Social buttons ===== */
-var visited = {};
+var picked = {};
 function renderSocials() {
   var box = document.getElementById("socials"); box.innerHTML = "";
-  CONFIG.SOCIALS.filter(function (s) { return s.url; }).forEach(function (s) {
-    var a = document.createElement("a");
-    a.className = "soc" + (visited[s.name] ? " done" : ""); a.href = s.url; a.target = "_blank"; a.rel = "noopener";
-    a.innerHTML = "<span></span><small></small>";
-    a.firstChild.textContent = s.name; a.lastChild.textContent = visited[s.name] ? t("followed") : t("open") + " ↗";
-    a.onclick = function () { visited[s.name] = 1; setTimeout(renderSocials, 300); };
-    box.appendChild(a);
+  CONFIG.SOCIALS.filter(function (x) { return x.url; }).forEach(function (x) {
+    var row = document.createElement("div"); row.className = "soc" + (picked[x.name] ? " on" : "");
+    var lab = document.createElement("label"), cb = document.createElement("input"), nm = document.createElement("span");
+    cb.type = "checkbox"; cb.checked = !!picked[x.name];
+    cb.onchange = function () { picked[x.name] = cb.checked; row.classList.toggle("on", cb.checked); if (cb.checked) err("followed", ""); };
+    nm.textContent = (lang === "ur" ? "میں نے فالو کیا: " : "I followed on ") + x.name;
+    lab.appendChild(cb); lab.appendChild(nm);
+    var a = document.createElement("a"); a.href = x.url; a.target = "_blank"; a.rel = "noopener"; a.textContent = t("open") + " ↗";
+    row.appendChild(lab); row.appendChild(a); box.appendChild(row);
   });
 }
+function pickedList() { return CONFIG.SOCIALS.filter(function (x) { return x.url && picked[x.name]; }).map(function (x) { return x.name; }); }
 
 /* ===== Steps ===== */
 var step = 1, proofBlob = null;
@@ -402,7 +405,7 @@ function validate(s) {
   var ok = true;
   if (s === 1) {
     ok = err("handle", $("handle").value.trim().length < 2 ? "eHandle" : "") && ok;
-    ok = err("followed", !$("followed").checked ? "eFollow" : "") && ok;
+    ok = err("followed", pickedList().length ? "" : "eFollow") && ok;
   }
   if (s === 2) {
     ok = err("name", $("name").value.trim().length < 3 ? "eName" : "") && ok;
@@ -470,7 +473,7 @@ function submitEntry() {
       body: JSON.stringify({
         p_name: $("name").value.trim(), p_phone: normPhone($("phone").value), p_cnic: $("cnic").value,
         p_address: $("address").value.trim(), p_handle: $("handle").value.trim(),
-        p_followed: $("followed").checked, p_proof: path, p_lang: lang
+        p_followed: true, p_platforms: pickedList().join(", "), p_proof: path, p_lang: lang
       })
     });
   }).then(function (r) {
